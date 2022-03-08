@@ -6,5 +6,6 @@
     * [Creating Subjects](https://github.com/tghafari/mTBI-predict/wiki/creating-subjects)
     * [Opening and Closing a Visit](https://github.com/tghafari/mTBI-predict/wiki/opening-and-closing-a-visit)
     * [Uploading MEG data](https://github.com/tghafari/mTBI-predict/wiki/uploading-meg-data)
-    * [Supplementary Files](https://github.com/tghafari/mTBI-predict/wiki/uploading-supplementary-files)
+    * [Uploading MRI data](https://github.com/tghafari/mTBI-predict/wiki/uploading-mri-data)
+    * [Uploading Supplementary Files](https://github.com/tghafari/mTBI-predict/wiki/uploading-supplementary-files)
 * [Roadmap](https://github.com/tghafari/mTBI-predict/wiki/Roadmap)
