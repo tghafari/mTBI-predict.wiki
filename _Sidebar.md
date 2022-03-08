@@ -1,7 +1,7 @@
 [Home](https://github.com/tghafari/mTBI-predict/wiki/Home)
 * [Data Management](https://github.com/tghafari/mTBI-predict/wiki/Usage%3A-data-management)
   * [XNAT](https://github.com/tghafari/mTBI-predict/wiki/XNAT)
-    * [Getting Started](https://github.com/tghafari/mTBI-predict/wiki/getting-started)    
+    * [Getting Started](https://github.com/tghafari/mTBI-predict/wiki/1.-Getting-Started)    
     * [Navigatin the Site](https://github.com/tghafari/mTBI-predict/wiki/navigating-the-site)
     * [Creating Subjects](https://github.com/tghafari/mTBI-predict/wiki/creating-subjects)
     * [Opening and Closing a Visit](https://github.com/tghafari/mTBI-predict/wiki/opening-and-closing-a-visit)
