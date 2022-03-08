@@ -8,4 +8,11 @@
     * [Uploading MEG data](https://github.com/tghafari/mTBI-predict/wiki/uploading-meg-data)
     * [Uploading MRI data](https://github.com/tghafari/mTBI-predict/wiki/uploading-mri-data)
     * [Uploading Supplementary Files](https://github.com/tghafari/mTBI-predict/wiki/uploading-supplementary-files)
+
+  * [BIDS](https://github.com/tghafari/mTBI-predict/wiki/BIDS)
+    * [What is BIDS](https://github.com/tghafari/mTBI-predict/wiki/1.-Getting-Started)
+    * [Why BIDS](https://github.com/tghafari/mTBI-predict/wiki/1.-Getting-Started) 
+    * [Naming Conventions](https://github.com/tghafari/mTBI-predict/wiki/1.-Getting-Started) 
+    * [Work with BIDS](https://github.com/tghafari/mTBI-predict/wiki/1.-Getting-Started) 
+
 * [Roadmap](https://github.com/tghafari/mTBI-predict/wiki/Roadmap)
