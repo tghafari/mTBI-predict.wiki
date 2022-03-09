@@ -15,4 +15,5 @@
     * [Naming Conventions](https://github.com/tghafari/mTBI-predict/wiki/1.-Getting-Started) 
     * [Work with BIDS](https://github.com/tghafari/mTBI-predict/wiki/1.-Getting-Started) 
 
+  * [Guidelines for Contributions]
 * [Roadmap](https://github.com/tghafari/mTBI-predict/wiki/Roadmap)
