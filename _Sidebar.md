@@ -13,6 +13,6 @@
     * [Why BIDS](https://github.com/tghafari/mTBI-predict/wiki/1.-Getting-Started) 
     * [Naming Conventions](https://github.com/tghafari/mTBI-predict/wiki/1.-Getting-Started) 
     * [Work with BIDS](https://github.com/tghafari/mTBI-predict/wiki/1.-Getting-Started) 
-* [Guidelines for Contributions](https://github.com/tghafari/mTBI-predict/wiki/Guidelines-for-Contributions)
+* [Guidelines for Contributions](https://github.com/tghafari/mTBI-predict/wiki/Guide-to-Clean-Coding)
 
 * [Roadmap](https://github.com/tghafari/mTBI-predict/wiki/Roadmap)
