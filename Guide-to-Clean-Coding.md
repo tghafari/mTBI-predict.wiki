@@ -1,0 +1,1 @@
+https://peps.python.org/pep-0008/#should-a-line-break-before-or-after-a-binary-operator
