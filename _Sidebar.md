@@ -10,6 +10,7 @@
     * [Uploading Supplementary Files](https://github.com/tghafari/mTBI-predict/wiki/uploading-supplementary-files)
   * [BIDS](https://github.com/tghafari/mTBI-predict/wiki/BIDS)
     * [What is BIDS and Why?](https://github.com/tghafari/mTBI-predict/wiki/1.-What-is-BIDS-and-why%3F)
+    * [File Format Specifications](https://github.com/tghafari/mTBI-predict/wiki/2.-File-Format-Specifications)
     * [Naming Conventions](https://github.com/tghafari/mTBI-predict/wiki/1.-Getting-Started) 
     * [Work with BIDS](https://github.com/tghafari/mTBI-predict/wiki/1.-Getting-Started) 
 * [Guidelines for Contributions](https://github.com/tghafari/mTBI-predict/wiki/Guide-to-Clean-Coding)
