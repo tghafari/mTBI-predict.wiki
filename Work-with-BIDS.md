@@ -1,0 +1,1 @@
+This page is going to be about how to write in BIDS format using MNE-Python.
