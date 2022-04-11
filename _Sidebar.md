@@ -12,7 +12,7 @@
     * [What is BIDS and Why?](https://github.com/tghafari/mTBI-predict/wiki/1.-What-is-BIDS-and-why%3F)
     * [File Format Specifications](https://github.com/tghafari/mTBI-predict/wiki/2.-File-Format-Specifications)
     * [Naming Conventions and Folder Structure](https://github.com/tghafari/mTBI-predict/wiki/3.-Naming-Convention-and-Folder-Structure-for-mTBI-predict-Files) 
-    * [Work with BIDS](https://github.com/tghafari/mTBI-predict/wiki/1.-Getting-Started) 
+    * [Work with BIDS](https://github.com/tghafari/mTBI-predict/wiki/Work-with-BIDS) 
 * [Guidelines for Contributions](https://github.com/tghafari/mTBI-predict/wiki/Guide-to-Clean-Coding)
 
 * [Roadmap](https://github.com/tghafari/mTBI-predict/wiki/Roadmap)
