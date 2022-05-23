@@ -1,5 +1,5 @@
 [Home](https://github.com/tghafari/mTBI-predict/wiki/Home)
-* [Triggers and Coding Schemes](https://github.com/tghafari/mTBI-predict/wiki/1.-MEG-and-Eyetracker-coding-schemes)
+* [Triggers and Coding Schemes](https://github.com/tghafari/mTBI-predict/wiki/Triggers-and-Coding-Schemes)
   * [MEG and Eyetracker coding schemes](https://github.com/tghafari/mTBI-predict/wiki/1.-MEG-and-Eyetracker-coding-schemes)
   * [Institutional Abbreviations](https://github.com/tghafari/mTBI-predict/wiki/1.-MEG-and-Eyetracker-coding-schemes)
   * [Participant ID Coding Scheme](https://github.com/tghafari/mTBI-predict/wiki/1.-MEG-and-Eyetracker-coding-schemes)
