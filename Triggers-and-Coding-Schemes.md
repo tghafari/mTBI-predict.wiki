@@ -1,0 +1,1 @@
+In this section you can find the coding schemes for naming conventions as well as triggers.
