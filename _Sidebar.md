@@ -1,4 +1,5 @@
 [Home](https://github.com/tghafari/mTBI-predict/wiki/Home)
+* [Triggers and Coding Schemes]
 * [Data Management](https://github.com/tghafari/mTBI-predict/wiki/Usage%3A-data-management)
   * [XNAT](https://github.com/tghafari/mTBI-predict/wiki/XNAT)
     * [Getting Started](https://github.com/tghafari/mTBI-predict/wiki/1.-Getting-Started)    
