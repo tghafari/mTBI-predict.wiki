@@ -1,6 +1,6 @@
 [Home](https://github.com/tghafari/mTBI-predict/wiki/Home)
-* [Triggers and Coding Schemes](https://github.com/tghafari/mTBI-predict/wiki/Triggers-and-Coding-Schemes)
 * [Experiments](https://github.com/tghafari/mTBI-predict/wiki/Experiments)
+  * [Triggers and Coding Schemes](https://github.com/tghafari/mTBI-predict/wiki/Triggers-and-Coding-Schemes)
   * [Experiment: Spatial Attention](https://github.com/tghafari/mTBI-predict/wiki/Experiment:-Spatial-Attention)
     * [MEG and Eyetracker coding schemes](https://github.com/tghafari/mTBI-predict/wiki/1.-MEG-and-Eyetracker-coding-schemes)
     * [Institutional Abbreviations](https://github.com/tghafari/mTBI-predict/wiki/1.-MEG-and-Eyetracker-coding-schemes)
