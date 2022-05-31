@@ -4,7 +4,7 @@
     * [1. Spatial Attention](https://github.com/tghafari/mTBI-predict/wiki/Experiment:-Spatial-Attention)
       * [1.1. MEG and Eyelink Triggers](https://github.com/tghafari/mTBI-predict/wiki/1.-MEG-and-Eyetracker-coding-schemes)
     * [2. Choice Reaction Task](https://github.com/tghafari/mTBI-predict/wiki/2.1.-MEG-and-Eyetracker-coding-schemes)
-      * [2.1. MEG and Eyelink Triggers](https://github.com/tghafari/mTBI-predict/wiki/1.-MEG-and-Eyetracker-coding-schemes)
+      * [2.1. MEG and Eyelink Triggers](https://github.com/tghafari/mTBI-predict/wiki/2.1.-MEG-and-Eyetracker-coding-schemes)
     * [3. Emotional Face Perception](https://github.com/tghafari/mTBI-predict/wiki/Experiment:-Spatial-Attention)
       * [3.1. MEG and Eyelink Triggers](https://github.com/tghafari/mTBI-predict/wiki/3.1.-MEG-and-Eyetracker-coding-schemes)
 
