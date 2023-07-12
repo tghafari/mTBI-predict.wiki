@@ -4,7 +4,7 @@
 
 ![Aspose Words 1c341cbf-9dad-486f-a8cb-d71b90ab1a44 001](https://github.com/tghafari/mTBI-predict/assets/61696572/40ddba3f-b74a-49e0-ba96-9c3c740ee443)
 
-4. Go to Main\_Experiment and open SpAtt210422.m
+4. Go to Main\_Experiment and open SpAtt210422.m (or RestState020322.m or EmotionalFace280422.m or CRT200522.m)
 
 ![Aspose Words 1c341cbf-9dad-486f-a8cb-d71b90ab1a44 002](https://github.com/tghafari/mTBI-predict/assets/61696572/c6f7884c-249a-4c39-8dea-a984689b1bd6)
 
