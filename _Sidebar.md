@@ -1,5 +1,6 @@
 [Home](https://github.com/tghafari/mTBI-predict/wiki/Home)
 * [Experiments](https://github.com/tghafari/mTBI-predict/wiki/Experiments)
+  * [Instructions for running the tasks in MATLAB](https://github.com/tghafari/mTBI-predict/wiki/Instructions)
   * [Triggers and Coding Schemes](https://github.com/tghafari/mTBI-predict/wiki/Triggers-and-Coding-Schemes)
     * [1. Spatial Attention](https://github.com/tghafari/mTBI-predict/wiki/Experiment:-Spatial-Attention)
       * [1.1. MEG and Eyelink Triggers](https://github.com/tghafari/mTBI-predict/wiki/1.1.-MEG-and-Eyetracker-coding-schemes)
