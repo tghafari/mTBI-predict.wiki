@@ -2,34 +2,35 @@
 2. Navigate to the folder containing the scripts.
 3. Add the folder into the path manually:
 
-![](https://github.com/tghafari/STN-stimulation-oscillation/blob/main/Instructions/figures/Aspose.Words.1c341cbf-9dad-486f-a8cb-d71b90ab1a44.001.png)
+![Aspose Words 1c341cbf-9dad-486f-a8cb-d71b90ab1a44 001](https://github.com/tghafari/mTBI-predict/assets/61696572/40ddba3f-b74a-49e0-ba96-9c3c740ee443)
 
-4. Go to Main\_Experiment and open SpAtt050723.m
+4. Go to Main\_Experiment and open SpAtt210422.m
 
-![](https://github.com/tghafari/STN-stimulation-oscillation/blob/main/Instructions/figures/Aspose.Words.1c341cbf-9dad-486f-a8cb-d71b90ab1a44.002.png)
+![Aspose Words 1c341cbf-9dad-486f-a8cb-d71b90ab1a44 002](https://github.com/tghafari/mTBI-predict/assets/61696572/c6f7884c-249a-4c39-8dea-a984689b1bd6)
 
 5. Press ‘Run’
 6. Answer to the questions that appear in the command window:
 - First question: n
 
-![](https://github.com/tghafari/STN-stimulation-oscillation/blob/main/Instructions/figures/Aspose.Words.1c341cbf-9dad-486f-a8cb-d71b90ab1a44.003.png)
+![Aspose Words 1c341cbf-9dad-486f-a8cb-d71b90ab1a44 003](https://github.com/tghafari/mTBI-predict/assets/61696572/0fb44927-39ad-4b48-af40-ff10f18012b5)
 
-- Second question: n
+- Second question: 
+  - 'n' for Aston, 'y' for Birmingham and Nottingham
 
-![](https://github.com/tghafari/STN-stimulation-oscillation/blob/main/Instructions/figures/Aspose.Words.1c341cbf-9dad-486f-a8cb-d71b90ab1a44.004.png)
+![Aspose Words 1c341cbf-9dad-486f-a8cb-d71b90ab1a44 004](https://github.com/tghafari/mTBI-predict/assets/61696572/6c0bce64-fb6a-4b2a-b010-b13c207333f5)
 
-- Third questions: y
+- (Only for Aston) Third questions: y
 
-![](https://github.com/tghafari/STN-stimulation-oscillation/blob/main/Instructions/figures/Aspose.Words.1c341cbf-9dad-486f-a8cb-d71b90ab1a44.005.png)
+![Aspose Words 1c341cbf-9dad-486f-a8cb-d71b90ab1a44 005](https://github.com/tghafari/mTBI-predict/assets/61696572/8156ab8e-9ab0-49c8-8837-626b8841cfdd)
 
 7. A question box appears, answer according to the following:
 
-![](https://github.com/tghafari/STN-stimulation-oscillation/blob/main/Instructions/figures/Aspose.Words.1c341cbf-9dad-486f-a8cb-d71b90ab1a44.006.png)
+![Aspose Words 1c341cbf-9dad-486f-a8cb-d71b90ab1a44 006](https://github.com/tghafari/mTBI-predict/assets/61696572/d34bba1a-d0e1-49e3-aaa4-e65e47a79736)
 
-   - First participant: S101
-   - Second participant: S102
+   - First healthy participant: 2001
+   - First patient: 1001
    - So on and so forth
-   - If you would like to test the paradigm for ‘Subject Code’ put: T101, T102, …. (so that it does not overwrite the subject data)
+   - If you would like to test the paradigm for ‘Subject Code’ put: T1001, T1002, …. (so that it does not overwrite the subject data)
    - Press ‘OK’ when done.
 8. The experiment will start in a few minutes (depending on the speed of the computer): 
    - The instructions for how to do the experiment will show up on the screen.
