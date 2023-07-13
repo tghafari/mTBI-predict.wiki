@@ -28,8 +28,9 @@
 ![Aspose Words 1c341cbf-9dad-486f-a8cb-d71b90ab1a44 006](https://github.com/tghafari/mTBI-predict/assets/61696572/d34bba1a-d0e1-49e3-aaa4-e65e47a79736)
 
    - First healthy participant: 2001
-   - First patient: 1001
+   - First session in Birmingham: 01B
    - So on and so forth
+   - Please refer to [this](https://github.com/tghafari/mTBI-predict/wiki/3.-Naming-Convention-and-Folder-Structure-for-mTBI-predict-Files) wiki page fordetailed explanations of file names.
    - If you would like to test the paradigm for ‘Subject Code’ put: T1001, T1002, …. (so that it does not overwrite the subject data)
    - Press ‘OK’ when done.
 8. The experiment will start in a few minutes (depending on the speed of the computer): 
